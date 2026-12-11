@@ -24,7 +24,7 @@
   "license": "MIT",
   "dependencies": {
     "commander": "^13.0.0",
-    "glob": "^11.0.0"
+    "glob": "^14.0.6"
   },
   "repository": {
     "type": "git",
